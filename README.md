@@ -1,6 +1,10 @@
-### Tuts+ Tutorial: [Building a Bootstrap Contact Form Using PHP and AJAX](https://webdesign.tutsplus.com/tutorials/building-a-bootstrap-contact-form-using-php-and-ajax--cms-23068)
-#### Instructor: Aaron Vanston
+### Prototype: Lambda.Global — Open for Jobs
 
-In this tutorial I’ll go over the steps on creating a working contact form, utilising the ever popular front-end framework Bootstrap, in combination with AJAX and PHP.
+Open `open-for-jobs.html` in a browser to preview the "Open for Jobs" newsfeed. It features:
 
-**Available on Tuts+ August 2015**
+- Rich talent cards with avatars, logos, tags, and call‑to‑action buttons
+- Portfolio carousel for images/videos
+- Sticky filter bar for role, skills, location/time zone, and availability
+- Responsive, glass/gradient theme inspired by Lambda.Global
+
+Tech stack: Bootstrap, custom CSS, vanilla JavaScript (no build step required).

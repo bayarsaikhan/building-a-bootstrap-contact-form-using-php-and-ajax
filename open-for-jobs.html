@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lambda.Global — Open for Jobs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/open-for-jobs.css" />
+</head>
+<body>
+    <header class="ofj-hero">
+        <div class="ofj-hero__bg"></div>
+        <div class="container">
+            <div class="ofj-hero__content">
+                <h1 class="ofj-hero__title">Open for Jobs</h1>
+                <p class="ofj-hero__subtitle">Talents actively open to new opportunities. Discover, verify, and contact them directly.</p>
+                <div class="ofj-cta">
+                    <a class="btn btn-dark ofj-btn--primary" href="#post">Im Open for Jobs</a>
+                    <a class="btn btn-outline-light ofj-btn--ghost" href="#feed">Browse Talents</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="feed" class="ofj-main container">
+        <section class="ofj-filters">
+            <div class="ofj-filters__row">
+                <div class="ofj-filter">
+                    <label>Role</label>
+                    <select id="filter-role" class="form-control">
+                        <option value="">Any</option>
+                        <option>Frontend Engineer</option>
+                        <option>Backend Engineer</option>
+                        <option>Full‑stack Engineer</option>
+                        <option>Data Scientist</option>
+                        <option>Product Designer</option>
+                        <option>Product Manager</option>
+                    </select>
+                </div>
+                <div class="ofj-filter">
+                    <label>Skills</label>
+                    <input id="filter-skills" type="text" class="form-control" placeholder="e.g. React, Node.js, Figma" />
+                </div>
+                <div class="ofj-filter">
+                    <label>Location/Time Zone</label>
+                    <select id="filter-location" class="form-control">
+                        <option value="">Any</option>
+                        <option>APAC (UTC+7 to +10)</option>
+                        <option>EMEA (UTC-1 to +3)</option>
+                        <option>Americas (UTC-8 to -3)</option>
+                    </select>
+                </div>
+                <div class="ofj-filter">
+                    <label>Availability</label>
+                    <select id="filter-availability" class="form-control">
+                        <option value="">Any</option>
+                        <option>Immediate</option>
+                        <option>2 weeks</option>
+                        <option>1 month</option>
+                        <option>Contract</option>
+                        <option>Internship</option>
+                    </select>
+                </div>
+                <div class="ofj-filter ofj-filter--search">
+                    <label>&nbsp;</label>
+                    <input id="filter-search" type="text" class="form-control" placeholder="Search name, company, school" />
+                </div>
+            </div>
+        </section>
+
+        <section class="ofj-grid" id="ofj-grid">
+            <!-- Cards populated by JS -->
+        </section>
+    </main>
+
+    <template id="talent-card-template">
+        <article class="ofj-card">
+            <div class="ofj-card__media">
+                <div class="ofj-card__carousel"></div>
+                <div class="ofj-card__badges"></div>
+            </div>
+            <div class="ofj-card__body">
+                <div class="ofj-card__header">
+                    <img class="ofj-card__avatar" alt="" />
+                    <div class="ofj-card__person">
+                        <h3 class="ofj-card__name"></h3>
+                        <p class="ofj-card__title"></p>
+                    </div>
+                    <div class="ofj-card__availability"></div>
+                </div>
+                <p class="ofj-card__summary"></p>
+                <div class="ofj-card__meta">
+                    <div class="ofj-card__logos"></div>
+                    <div class="ofj-card__tags"></div>
+                </div>
+                <div class="ofj-card__actions">
+                    <a class="btn btn-dark ofj-btn--primary ofj-action-contact" target="_blank">Contact</a>
+                    <a class="btn btn-outline-light ofj-btn--ghost ofj-action-profile" target="_blank">View Profile</a>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <script src="js/jquery-1.11.2.min.js"></script>
+    <script src="js/open-for-jobs.js"></script>
+</body>
+</html>
